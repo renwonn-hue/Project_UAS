@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Guru — LiterAsa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo">
+          <div class="brand-icon" style="width:36px;height:36px;">
+            <i data-lucide="book-open-check" style="width:18px;height:18px;"></i>
+          </div>
+          <span class="brand-title" style="font-size:1.25rem;">LiterAsa</span>
+        </div>
+      </div>
+
+      <nav id="sidebar-nav" class="sidebar-nav" aria-label="Menu Guru"></nav>
+
+      <div class="sidebar-footer">
+        <button type="button" id="sidebar-logout-btn" class="nav-item" style="color:#ef4444;">
+          <i data-lucide="log-out" style="width:18px;height:18px;"></i>
+          <span>Keluar</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main-wrapper">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="menu-toggle-btn" class="menu-toggle-btn" aria-label="Buka Menu">
+            <i data-lucide="menu"></i>
+          </button>
+          <h1 id="page-title-header" class="page-title-header">Kirim Literasi</h1>
+        </div>
+
+        <div class="topbar-right">
+          <div id="header-lang-wrap"></div>
+          <div class="user-pill">
+            <div id="header-avatar" class="user-avatar">G</div>
+            <div class="user-meta">
+              <span id="header-user-name" class="user-name">Guru</span>
+              <span id="header-user-role" class="user-role">Guru</span>
+            </div>
+          </div>
+          <button type="button" id="logout-btn" class="btn btn-sm btn-danger-soft">
+            <i data-lucide="log-out" style="width:15px;height:15px;"></i>
+            <span>Keluar</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="guru-content" class="main-content"></main>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/pages/guru.js"></script>
+</body>
+</html>
